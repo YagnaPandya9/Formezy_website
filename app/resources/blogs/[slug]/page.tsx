@@ -5,6 +5,14 @@ import { notFound } from "next/navigation";
 import { ArrowLeft, Check, Clock, ChevronRight, Tag } from "lucide-react";
 import Accordion, { type AccordionItem } from "@/components/ui/Accordion";
 import { blogPosts, getBlogPost } from "@/lib/blog-data";
+import JsonLd from "@/components/seo/JsonLd";
+import {
+  ORG_ID,
+  absoluteUrl,
+  breadcrumbJsonLd,
+  faqJsonLd,
+  toIsoDate,
+} from "@/lib/seo";
 
 type Params = { slug: string };
 
@@ -23,7 +31,14 @@ export async function generateMetadata({
   return {
     title: `${post.title} ${post.titleHighlight} | Formezy Blog`,
     description: post.excerpt,
-    openGraph: { images: [post.image] },
+    alternates: { canonical: `/resources/blogs/${post.slug}` },
+    openGraph: {
+      type: "article",
+      url: `/resources/blogs/${post.slug}`,
+      title: `${post.title} ${post.titleHighlight}`,
+      description: post.excerpt,
+      images: [post.image],
+    },
   };
 }
 
@@ -42,11 +57,36 @@ export default async function BlogDetailPage({
     answer: f.answer,
   }));
 
+  const postPath = `/resources/blogs/${post.slug}`;
+  const headline = `${post.title} ${post.titleHighlight}`;
+  const published = toIsoDate(post.date);
+  const structuredData: Record<string, unknown>[] = [
+    {
+      "@type": "BlogPosting",
+      "@id": `${absoluteUrl(postPath)}#article`,
+      headline,
+      description: post.excerpt,
+      image: absoluteUrl(post.image),
+      ...(published ? { datePublished: published, dateModified: published } : {}),
+      author: { "@id": ORG_ID },
+      publisher: { "@id": ORG_ID },
+      mainEntityOfPage: absoluteUrl(postPath),
+      articleSection: post.tag,
+    },
+    breadcrumbJsonLd([
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/resources/blogs" },
+      { name: headline, path: postPath },
+    ]),
+  ];
+  if (post.faqs.length > 0) structuredData.push(faqJsonLd(post.faqs));
+
   /* Suggest 3 other articles (exclude current) */
   const related = blogPosts.filter((p) => p.slug !== slug).slice(0, 3);
 
   return (
     <>
+      <JsonLd data={structuredData} />
       {/* ── Hero ── */}
       <section className="relative overflow-hidden pb-6 pt-8 md:pt-12">
         <div className="container-app">

@@ -3,6 +3,13 @@ import { Inter, Rancho, Sora } from "next/font/google";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import BookDemoModal from "@/components/ui/BookDemoModal";
+import JsonLd from "@/components/seo/JsonLd";
+import {
+  SITE_URL,
+  organizationJsonLd,
+  softwareJsonLd,
+  websiteJsonLd,
+} from "@/lib/seo";
 import "./globals.css";
 
 const inter = Inter({
@@ -26,7 +33,10 @@ const rancho = Rancho({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://formezy.com"),
+  metadataBase: new URL(SITE_URL),
+  // "./" resolves to each page's own URL, so every page gets a self-referencing
+  // canonical and og:url instead of all pointing at the homepage.
+  alternates: { canonical: "./" },
   title: {
     default: "Formezy — Build Enterprise Systems Without Complex Development",
     template: "%s · Formezy",
@@ -45,7 +55,7 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     type: "website",
-    url: "https://formezy.com",
+    url: "./",
     title: "Formezy — Enterprise Application Platform",
     description:
       "Build enterprise systems without complex development. Unified workflows, automation and intelligence on one platform.",
@@ -70,6 +80,7 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${inter.variable} ${sora.variable} ${rancho.variable}`}>
       <body className="min-h-screen overflow-x-hidden">
+        <JsonLd data={[organizationJsonLd(), websiteJsonLd(), softwareJsonLd()]} />
         {/* Global page background — HomeBG covers every page */}
         <div
           className="pointer-events-none fixed inset-0 -z-50"
