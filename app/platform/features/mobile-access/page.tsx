@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import MobileAccessContent from "@/components/sections/platform/MobileAccessContent";
+import FaqSection from "@/components/seo/FaqSection";
+import { mobileFaqs } from "@/lib/faq-data";
 
 export const metadata: Metadata = {
   title: "Mobile Access",
@@ -8,5 +10,10 @@ export const metadata: Metadata = {
 };
 
 export default function MobileAccessPage() {
-  return <MobileAccessContent />;
+  return (
+    <>
+      <MobileAccessContent />
+      <FaqSection faqs={mobileFaqs} />
+    </>
+  );
 }

@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import IntegrationsConnectorsContent from "@/components/sections/platform/IntegrationsConnectorsContent";
+import FaqSection from "@/components/seo/FaqSection";
+import { integrationsFaqs } from "@/lib/faq-data";
 
 export const metadata: Metadata = {
   title: "Integration & Connectors",
@@ -8,5 +10,10 @@ export const metadata: Metadata = {
 };
 
 export default function IntegrationsConnectorsPage() {
-  return <IntegrationsConnectorsContent />;
+  return (
+    <>
+      <IntegrationsConnectorsContent />
+      <FaqSection faqs={integrationsFaqs} />
+    </>
+  );
 }

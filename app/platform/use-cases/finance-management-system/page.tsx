@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import FinanceManagementContent from "@/components/sections/platform/FinanceManagementContent";
 
 export const metadata: Metadata = {
-  title: "Finance Management System | Formezy",
+  title: "Finance Management System",
   description:
     "Build a tailored finance management system to streamline approvals, accounting workflows, reconciliation, budgeting, and reporting.",
 };

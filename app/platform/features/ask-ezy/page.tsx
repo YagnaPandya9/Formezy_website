@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import AskEzyContent from "@/components/sections/platform/AskEzyContent";
+import FaqSection from "@/components/seo/FaqSection";
+import { askEzyFaqs } from "@/lib/faq-data";
 
 export const metadata: Metadata = {
   title: "AskEzy Intelligence",
@@ -8,5 +10,10 @@ export const metadata: Metadata = {
 };
 
 export default function AskEzyPage() {
-  return <AskEzyContent />;
+  return (
+    <>
+      <AskEzyContent />
+      <FaqSection faqs={askEzyFaqs} />
+    </>
+  );
 }

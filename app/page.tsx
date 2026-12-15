@@ -12,6 +12,8 @@ import Testimonials from "@/components/sections/home/Testimonials";
 import BuildErp from "@/components/sections/home/BuildErp";
 import Integrations from "@/components/sections/home/Integrations";
 import Oprations from "@/components/sections/home/Operations";
+import FaqSection from "@/components/seo/FaqSection";
+import { homeFaqs } from "@/lib/faq-data";
 
 export default function HomePage() {
   return (
@@ -30,6 +32,7 @@ export default function HomePage() {
         <BuildErp />
         <Integrations />
         <Oprations />
+        <FaqSection faqs={homeFaqs} title="Formezy questions, answered" />
       </>
     </HomeMotionProvider>
   );

@@ -1,0 +1,35 @@
+# Formezy
+
+> Formezy is an Enterprise Application Platform by Safal Infosoft (Ahmedabad, India, founded 2006) for building ERP, CRM, supply chain and operations systems with low-code tools and the AskEzy AI assistant. DataNote ERP is now part of Formezy. Formezy runs on the web, iOS and Android, and serves manufacturing (heavy, process, discrete), metals, retail, wholesale, rental and construction/EPC businesses.
+
+## Platform
+- [Platform overview](https://formezy.com/platform/overview): what Formezy is and how it works
+- [How it works](https://formezy.com/platform/how-it-works)
+- [Capabilities](https://formezy.com/platform/capabilities)
+- [Features](https://formezy.com/platform/features): low-code builder, workflow automation, agentic workflows, logic builder, reporting dashboards
+- [AskEzy AI](https://formezy.com/platform/features/ask-ezy): ask questions of live business data in plain language
+- [Developer Studio](https://formezy.com/platform/features/developer-studio)
+- [Mobile access](https://formezy.com/platform/features/mobile-access)
+- [Security and compliance](https://formezy.com/platform/features/security-compliance)
+- [Integrations and connectors](https://formezy.com/platform/integrations-connectors)
+
+## Use cases and industries
+- [All use cases](https://formezy.com/platform/use-cases)
+- [Tailored ERP](https://formezy.com/platform/use-cases/tailored-erp)
+- [Tailored CRM](https://formezy.com/platform/use-cases/tailored-crm)
+- [Inventory management system](https://formezy.com/platform/use-cases/inventory-management-system)
+- [Supply chain management system](https://formezy.com/platform/use-cases/supply-chain-management-system)
+- [Heavy manufacturing](https://formezy.com/platform/use-cases/heavy-manufacturing)
+- [Process industries](https://formezy.com/platform/use-cases/process-industries)
+- [Discrete manufacturing](https://formezy.com/platform/use-cases/discrete-manufacturing)
+- [Formezy Metal ERP](https://metalerp.com/): ERP for tube, pipe, coil, wire, rolling mill, flange and fastener manufacturers
+
+## Resources
+- [Blog](https://formezy.com/resources/blogs)
+- [Case studies](https://formezy.com/resources/case-studies)
+- [Videos](https://formezy.com/resources/videos)
+
+## Company
+- [About Safal Infosoft](https://formezy.com/about/safal-infosoft)
+- [Leadership](https://formezy.com/about/leadership)
+- [Contact](https://formezy.com/contact): hello@safalinfosoft.com

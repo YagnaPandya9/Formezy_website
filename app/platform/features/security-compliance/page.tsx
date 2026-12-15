@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import SecurityComplianceContent from "@/components/sections/platform/SecurityComplianceContent";
+import FaqSection from "@/components/seo/FaqSection";
+import { securityFaqs } from "@/lib/faq-data";
 
 export const metadata: Metadata = {
   title: "Security & Compliance",
@@ -8,5 +10,10 @@ export const metadata: Metadata = {
 };
 
 export default function SecurityCompliancePage() {
-  return <SecurityComplianceContent />;
+  return (
+    <>
+      <SecurityComplianceContent />
+      <FaqSection faqs={securityFaqs} />
+    </>
+  );
 }

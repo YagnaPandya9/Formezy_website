@@ -3,7 +3,7 @@ import { blogPosts } from "@/lib/blog-data";
 import BlogListContent from "@/components/sections/resources/BlogListContent";
 
 export const metadata: Metadata = {
-  title: "Blog | Formezy",
+  title: "Blog",
   description:
     "Stay updated with ideas, trends and practical knowledge across automation, workflows and modern business operations.",
 };
