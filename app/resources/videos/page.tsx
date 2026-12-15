@@ -13,7 +13,7 @@ import {
 } from "@/components/illustrations/VideoThumbs";
 
 export const metadata: Metadata = {
-  title: "Videos | Formezy",
+  title: "Videos",
   description:
     "Visual insights into how businesses build, automate and scale with Formezy. Watch product walkthroughs, explainer videos and real-world use cases.",
 };

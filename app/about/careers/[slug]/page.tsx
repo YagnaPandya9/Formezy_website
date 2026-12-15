@@ -18,7 +18,7 @@ export async function generateMetadata({
   const job = getJob(slug);
   if (!job) return { title: "Role not found" };
   return {
-    title: `${job.title} ${job.titleHighlight} | Careers | Formezy`,
+    title: `${job.title} ${job.titleHighlight} | Careers`,
     description: job.description[0],
   };
 }

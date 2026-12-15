@@ -70,6 +70,14 @@ export const metadata: Metadata = {
   icons: {
     icon: "/favicon.ico",
   },
+  // Search Console / Bing Webmaster Tools ownership tags. Set the codes in
+  // .env.local before building; nothing is emitted while they are empty.
+  verification: {
+    google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION || undefined,
+    other: process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION
+      ? { "msvalidate.01": process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION }
+      : undefined,
+  },
 };
 
 export default function RootLayout({

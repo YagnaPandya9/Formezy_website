@@ -29,7 +29,7 @@ export async function generateMetadata({
   const post = getBlogPost(slug);
   if (!post) return { title: "Article not found" };
   return {
-    title: `${post.title} ${post.titleHighlight} | Formezy Blog`,
+    title: `${post.title} ${post.titleHighlight} | Blog`,
     description: post.excerpt,
     alternates: { canonical: `/resources/blogs/${post.slug}` },
     openGraph: {

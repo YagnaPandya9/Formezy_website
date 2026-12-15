@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import HeavyManufacturingContent from "@/components/sections/platform/HeavyManufacturingContent";
 
 export const metadata: Metadata = {
-  title: "Heavy Manufacturing Operations | Formezy",
+  title: "Heavy Manufacturing Operations",
   description:
     "Streamline large-scale, multi-layered manufacturing processes with structured workflows, real-time visibility, and complete operational control with Formezy.",
 };

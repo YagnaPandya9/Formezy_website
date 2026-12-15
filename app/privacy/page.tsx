@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import LegalPageHeader, { GradientText } from "@/components/legal/LegalPageHeader";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy | Formezy",
+  title: "Privacy Policy",
   description:
     "At Formezy, we are committed to protecting your privacy and ensuring that your personal and business information is handled in a safe and responsible manner.",
 };

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import CrmSystemContent from "@/components/sections/platform/CrmSystemContent";
 
 export const metadata: Metadata = {
-  title: "CRM System | Formezy",
+  title: "CRM System",
   description:
     "Build a CRM system that connects leads, opportunities, follow-ups, and communication workflows under one platform.",
 };

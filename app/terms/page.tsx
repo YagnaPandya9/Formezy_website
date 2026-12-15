@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import LegalPageHeader, { GradientText } from "@/components/legal/LegalPageHeader";
 
 export const metadata: Metadata = {
-  title: "Terms & Conditions | Formezy",
+  title: "Terms & Conditions",
   description:
     "Read the Terms & Conditions that govern your access to and use of the Formezy platform.",
 };

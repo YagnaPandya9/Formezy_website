@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import DocumentManagementSystem from "@/components/sections/platform/DocumentManagementSystem";
 
 export const metadata: Metadata = {
-  title: "Document Management System | Formezy",
+  title: "Document Management System",
   description:
     "Build a tailored CRM system that matches how your sales, success and marketing teams actually work.",
 };

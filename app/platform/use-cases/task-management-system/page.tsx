@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import TaskManagementContent from "@/components/sections/platform/TaskManagementContent";
 
 export const metadata: Metadata = {
-  title: "Task Management System | Formezy",
+  title: "Task Management System",
   description:
     "Build a Task Management system that matches how your sales, success and marketing teams actually work.",
 };
